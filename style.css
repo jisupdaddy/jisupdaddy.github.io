@@ -18,10 +18,12 @@ h3 { font-size: 17px; margin: 26px 0 4px; }
 p { margin: 0 0 14px; }
 .lead { font-size: 19px; color: var(--soft); max-width: 36em; }
 .en { color: var(--soft); }
-.app { display:block; margin-top: 28px; padding: 22px 24px; border-radius: 18px; background: var(--wash);
+.app { display:flex; gap: 18px; align-items: center; margin-top: 28px; padding: 22px 24px; border-radius: 18px; background: var(--wash);
   border-left: 6px solid var(--app, var(--accent)); color: var(--ink); text-decoration: none; }
 .app strong { font-size: 21px; display:block; }
 .app small { color: var(--soft); font-size: 15px; }
+.app img { flex: none; border-radius: 13px; }
+.app-icon { display:block; border-radius: 26px; margin: 8px 0 18px; box-shadow: 0 1px 0 var(--line); }
 .app:hover { background: #EBF0F5; }
 nav.links { display:flex; flex-wrap:wrap; gap: 10px; margin: 22px 0 0; }
 nav.links a { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); text-decoration:none; font-weight:600; }
