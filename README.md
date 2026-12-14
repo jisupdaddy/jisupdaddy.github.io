@@ -1,6 +1,7 @@
-# JisupDaddy Studio website
+# JisupDad Studio website
 
 GitHub Pages site for https://jisupdaddy.github.io (plain static HTML; no scripts, trackers or web fonts).
+The GitHub account is `jisupdaddy`; the studio brand is JisupDad Studio.
 
 Pages per app: `/<app>/` (intro), `/<app>/privacy/` (ko + en), `/<app>/support/` (contact + FAQ, ko + en).
 
